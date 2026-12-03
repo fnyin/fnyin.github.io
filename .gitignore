@@ -3,10 +3,10 @@
 **/*.quarto_ipynb
 
 # Ignore the root cv folder (source files, drafts, etc.)
-/cv/
+/cv/*
 
 # But allow the PDF through
-!/cv/*.pdf
+!/cv/cv_fan_yin.pdf
 
 # Mac system files
 .DS_Store
