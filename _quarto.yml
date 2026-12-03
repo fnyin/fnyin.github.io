@@ -10,7 +10,6 @@ website:
   title: "Fan Yin"
   favicon: "files/favicon.png"
   search: false
-  google-analytics: "G-J7ZMYNCBPC"
   navbar:
     logo: files/favicon.svg
     left:
